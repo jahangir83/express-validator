@@ -4,7 +4,6 @@ npm-debug.log*
 
 # Editors
 .idea
-.vscode
 *.iml
 
 # Build artifacts
@@ -19,3 +18,4 @@ npm-debug.log*
 /coverage
 /website/build
 .DS_Store
+config.bat
